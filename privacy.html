@@ -75,7 +75,7 @@
                 <li><strong>Reports:</strong> If you report a post, comment or person, we keep the report (what was reported, the reason, and any details you add) so we can review it.</li>
                 <li><strong>Notifications:</strong> To send push notifications, we store your device's push token and your notification preferences with your account. Weekly and monthly training report reminders are scheduled on your phone.</li>
                 <li><strong>AI features:</strong> AI Coach, Post-Session Insights, training report insights and the Notebook Scanner. When you use one, the App sends the training details it needs &mdash; for example recent sessions and their notes, techniques, focus points, your belt and training stats, and for the Notebook Scanner the text read from your photo (the photo itself is read on your phone and is not uploaded) &mdash; through our servers to our AI provider. We do not send your name, email address or account ID to the AI provider. We keep a count of your AI requests (which feature, how large, and when) to apply monthly limits. Your AI Coach conversations and insights are kept on your phone.</li>
-                <li><strong>Purchases:</strong> Subscriptions are handled by Apple; we never see your payment details. We store whether your account has Premium so our servers can provide Premium features.</li>
+                <li><strong>Purchases:</strong> Subscriptions are bought through Apple; we never see your payment details. We store whether your account has Premium so our servers can provide Premium features. In versions of the App that use RevenueCat (below), we also store the state of your subscription &mdash; the plan, when it started and when it renews or ends, whether it is in a free trial, cancelled or has a payment problem, and whether it was a test purchase &mdash; so we can keep Premium right when the App is closed. Only our servers can read it.</li>
                 <li><strong>Crash reports and app analytics (version 6 of the App):</strong> Version 6 includes Google's Firebase Crashlytics, which sends a report when the App crashes (such as the device model, iOS version and what the App was doing), and Google Analytics for Firebase, which records how the App is used (such as app opens and screens viewed) with a random identifier for the installation. Neither is linked to your account.</li>
                 <li><strong>Our website:</strong> trainbjjapp.com uses Google Analytics to count visits and see which pages are read.</li>
             </ul>
@@ -97,6 +97,7 @@
                 <li><strong>Google Firebase (Google Cloud):</strong> Sign-in, our database (your backup and social features), file storage (photos), our server functions, and push notifications; and, in version 6, Crashlytics and Analytics. Stored in the United States. See the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a>.</li>
                 <li><strong>AI providers &mdash; OpenAI and Anthropic:</strong> We are moving the AI features from OpenAI to Anthropic; until that is complete, a request may go to either. Under their terms for businesses, they do not use what we send to train their models, and they keep it only for a limited period for safety and abuse monitoring. See the <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a> and <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic</a> privacy policies.</li>
                 <li><strong>Apple:</strong> Sign in with Apple, App Store purchases, Apple Maps search, push notification delivery, and Apple Health (which stays on your phone).</li>
+                <li><strong>RevenueCat:</strong> Manages subscriptions in newer versions of the App, so Premium follows your account to your other devices. It receives your App Store purchase records, your account ID and basic device information (such as the iOS version and the App's version and language) &mdash; not your name or email address &mdash; and tells our servers when your subscription changes. See the <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy policy</a>.</li>
             </ul>
             <p>The App contains no advertising SDKs, and we do not track you across other companies' apps or websites.</p>
         </div>
@@ -121,8 +122,9 @@
             <p>
                 Either way, we delete from our servers: your account, username, profile and profile photo, your posts and
                 their photos, your reactions and comments and those on your posts, your follows, follow requests, training
-                partnerships, blocks and mutes, your notifications and push token, the backup of your training log, and your
-                AI usage records. Reports you have filed are kept, as described above.
+                partnerships, blocks and mutes, your notifications and push token, the backup of your training log, your
+                AI usage records, and our record of your subscription. Reports you have filed are kept, as described above.
+                RevenueCat keeps its own record of your purchases; ask us and we will have it deleted.
             </p>
             <p>
                 Deleting your account does not cancel a Premium subscription. Cancel it in Settings &gt; Apple ID &gt; Subscriptions.
